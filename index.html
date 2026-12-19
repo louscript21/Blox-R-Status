@@ -1,12 +1,124 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#141313" />
+    <meta name="description" content="Consultez l'état des services Blox R$." />
+
     <title>Blox R$ Status</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    Welcome to Blox R$ Status Page! Here you can check the current status of our services and any ongoing issues. Please check back regularly for updates.
-</body>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="https://www.bloxrbx.fr/img/Bloxlogo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header id="header">
+      <div class="header-inner">
+        <div id="lang_btn">
+          <span>Français</span>
+          <div class="lang-dropdown">
+            <a href="./en/status.html">English</a>
+            <a href="./index.html">Français</a>
+          </div>
+        </div>
+        <a href="https://www.bloxrbx.fr" class="brand">
+          <img src="https://www.bloxrbx.fr/img/Bloxlogo.png" alt="Blox R$" />
+          <span>Blox R$ <span class="brand-light">Status</span></span>
+        </a>
+
+        <a href="https://www.bloxrbx.fr" class="header-link">
+          <span>Retour au site</span>
+          <span>↗</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="main_content">
+      <section class="hero">
+        <div class="hero-label">
+          <span class="live-dot"></span>
+          SYSTEM MONITORING
+        </div>
+
+        <h1>État des <span>services.</span></h1>
+
+        <p>
+          Retrouvez ici l'état actuel de nos infrastructures et de nos
+          différents services.
+        </p>
+      </section>
+
+      <section class="News card">
+        <div class="News-content" id="news_content">
+          <span class="eyebrow">Nouvelles</span>
+          <div id="news_list">
+            <h2 id="news_title">Chargement...</h2>
+            <p id="news_description">Vérification des nouvelles.</p>
+          </div>
+        </div>
+
+        <div class="News-indicator" id="News_indicator"></div>
+      </section>
+
+      <section class="overview card">
+        <div class="overview-icon" id="overview_icon">✓</div>
+
+        <div class="overview-content">
+          <span class="eyebrow">GLOBAL STATUS</span>
+          <h2 id="site_status">Loading...</h2>
+          <p id="site_description">Checking service status.</p>
+        </div>
+
+        <div class="overview-indicator" id="overview_indicator"></div>
+      </section>
+
+      <section class="services-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">INFRASTRUCTURE</span>
+            <h2>Nos services</h2>
+          </div>
+
+          <span class="service-count" id="service_count">0 SERVICES</span>
+        </div>
+
+        <div class="services-list" id="services_list">
+          <!-- Généré en JavaScript -->
+        </div>
+      </section>
+
+      <section class="incidents-section">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">SUIVI</span>
+            <h2>Historique des incidents</h2>
+          </div>
+        </div>
+
+        <div class="card incidents-card" id="incidents_list">
+          <div class="empty-incidents">
+            <span class="empty-icon">✓</span>
+            <div>
+              <strong>Aucun incident récent</strong>
+              <p>Aucun incident n'est actuellement répertorié.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <p>Blox R$ Status · © 2026 Blox R$</p>
+        <span>Une transparence sur nos services.</span>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
 </html>
