@@ -6,38 +6,31 @@ document.addEventListener("DOMContentLoaded", async () => {
     {
       name: "Site web",
       description: "www.bloxrbx.fr",
-      status: "maintenance",
+      status: "operational",
     },
     {
       name: "Authentification",
       description: "Connexion et gestion des comptes",
-      status: "maintenance",
+      status: "operational",
     },
     {
       name: "Base de données",
       description: "Base de données",
-      status: "maintenance",
+      status: "operational",
     },
     {
       name: "Offres partenaires",
       description: "Murs d'offres",
-      status: "maintenance",
+      status: "operational",
     },
     {
       name: "Gestion du solde",
       description: "Gestion du solde de R$",
-      status: "maintenance",
+      status: "operational",
     },
   ];
 
-  const News = [
-    {
-      title: "Maintenance",
-      description:
-        "Nous procéderons à une maintenance sur nos services du 21 au 23 décembre. Le site web sera entièrement indisponible. Nous nous excusons pour tout inconvénient et vous remercions pour votre patience. Cette page sera également indisponible pendant cette période de maintenance. De nouvelles informations seront publiées ici une fois la maintenance terminée.",
-      date: "2026-12-09",
-    },
-  ];
+  const News = [];
 
   const statusConfig = {
     operational: {
@@ -60,15 +53,20 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   function renderNews() {
     const container = document.getElementById("news_list");
-    container.innerHTML = News.map(
-      (news) => `
+    if (News.length === 0) {
+      container.innerHTML = "<p>Aucune nouvelle pour le moment.</p>";
+      return;
+    } else {
+      container.innerHTML = News.map(
+        (news) => `
       <div class="news-item">
         <h3>${news.title}</h3>
         <p>${news.description}</p>
         <small>${news.date}</small>
       </div>
     `,
-    ).join("");
+      ).join("");
+    }
   }
 
   function renderServices() {
