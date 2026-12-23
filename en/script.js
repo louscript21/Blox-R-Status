@@ -6,27 +6,27 @@ document.addEventListener("DOMContentLoaded", async () => {
     {
       name: "Website",
       description: "www.bloxrbx.fr",
-      status: "operational",
+      status: "maintenance",
     },
     {
       name: "Authentification",
       description: "Connexion and account management",
-      status: "operational",
+      status: "maintenance",
     },
     {
       name: "Database",
       description: "Database",
-      status: "operational",
+      status: "maintenance",
     },
     {
       name: "partners offers",
       description: "Offers walls",
-      status: "operational",
+      status: "maintenance",
     },
     {
       name: "Solde gestion",
       description: "R$ balance management",
-      status: "operational",
+      status: "maintenance",
     },
   ];
 
