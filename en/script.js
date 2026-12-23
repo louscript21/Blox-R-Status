@@ -30,14 +30,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     },
   ];
 
-  const News = [
-    {
-      title: "Maintenance",
-      description:
-        "We will be performing maintenance on our services from the 21th to the 23rd of December. The website will be fully unavailable. We apologize for any inconvenience and appreciate your patience. This page will also be unavailable during this maintenance period. New information will be posted here once the maintenance is complete.",
-      date: "2026-12-09",
-    },
-  ];
+  const News = [];
 
   const statusConfig = {
     operational: {
@@ -60,15 +53,20 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   function renderNews() {
     const container = document.getElementById("news_list");
-    container.innerHTML = News.map(
-      (news) => `
+    if (News.length === 0) {
+      container.innerHTML = "<p>No news available at the moment.</p>";
+      return;
+    } else {
+      container.innerHTML = News.map(
+        (news) => `
       <div class="news-item">
         <h3>${news.title}</h3>
         <p>${news.description}</p>
         <small>${news.date}</small>
       </div>
     `,
-    ).join("");
+      ).join("");
+    }
   }
 
   function renderServices() {
